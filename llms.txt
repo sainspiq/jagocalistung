@@ -1,0 +1,30 @@
+# SAINSPIQ KIDZ — Les Privat Calistung & Mengaji ke Rumah
+
+> SAINSPIQ KIDZ adalah layanan les privat calistung (membaca, menulis, berhitung) dan mengaji untuk anak TK dan SD, dengan guru datang ke rumah siswa di kota-kota di Jawa: Jakarta, Surabaya, Bandung, Semarang, Bekasi, Tangerang, Depok, Bogor, Yogyakarta, Malang, Solo, Sidoarjo, dan Purwokerto. Informasi biaya dan pendaftaran melalui WhatsApp +62-851-8807-2997.
+
+## Halaman utama
+
+- [Beranda](https://lesprivatcalistung.id/): Gambaran layanan les privat calistung dan mengaji ke rumah untuk anak TK & SD se-Jawa.
+- [Area layanan](https://lesprivatcalistung.id/area/): Daftar kota dan kecamatan yang dilayani.
+- [Artikel](https://lesprivatcalistung.id/artikel/): Tips belajar, calistung, mengaji, dan parenting anak TK & SD untuk orang tua.
+- [Kontak](https://lesprivatcalistung.id/kontak/): Cara menghubungi SAINSPIQ KIDZ.
+
+## Area layanan per kota
+
+- [Les privat Jakarta](https://lesprivatcalistung.id/area/les-privat-jakarta)
+- [Les privat Surabaya](https://lesprivatcalistung.id/area/les-privat-surabaya)
+- [Les privat Bandung](https://lesprivatcalistung.id/area/les-privat-bandung)
+- [Les privat Semarang](https://lesprivatcalistung.id/area/les-privat-semarang)
+- [Les privat Bekasi](https://lesprivatcalistung.id/area/les-privat-bekasi)
+- [Les privat Tangerang](https://lesprivatcalistung.id/area/les-privat-tangerang)
+- [Les privat Depok](https://lesprivatcalistung.id/area/les-privat-depok)
+- [Les privat Bogor](https://lesprivatcalistung.id/area/les-privat-bogor)
+- [Les privat Yogyakarta](https://lesprivatcalistung.id/area/les-privat-yogyakarta)
+- [Les privat Malang](https://lesprivatcalistung.id/area/les-privat-malang)
+- [Les privat Solo](https://lesprivatcalistung.id/area/les-privat-solo)
+- [Les privat Sidoarjo](https://lesprivatcalistung.id/area/les-privat-sidoarjo)
+- [Les privat Purwokerto](https://lesprivatcalistung.id/area/les-privat-purwokerto)
+
+## Optional
+
+- [Sitemap](https://lesprivatcalistung.id/sitemap.xml): Daftar lengkap seluruh halaman website.
