@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://lesprivatcalistung.id/artikel/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -550,6 +550,12 @@
   <url>
     <loc>https://lesprivatcalistung.id/artikel/tanda-anak-siap-belajar-calistung-di-semarang</loc>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lesprivatcalistung.id/artikel/guru-les-calistung-datang-ke-rumah-di-bekasi</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
