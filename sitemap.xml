@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://lesprivatcalistung.id/artikel/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -610,6 +610,12 @@
   <url>
     <loc>https://lesprivatcalistung.id/artikel/persiapan-anak-masuk-sd-di-jakarta-kemampuan-calistung-dari-tk</loc>
     <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lesprivatcalistung.id/artikel/les-calistung-anak-sd-di-surabaya-kapan-perlu-guru-privat-di-rumah</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
